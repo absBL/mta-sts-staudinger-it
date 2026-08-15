@@ -1,4 +1,5 @@
 version: STSv1
 mode: testing
 mx: staudingerit-gmbh02e.mail.protection.outlook.com
+mx: staudingerit-gmbh02e.h-v1.mx.microsoft
 max_age: 86400
